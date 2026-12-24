@@ -435,7 +435,7 @@ function start() {
     // camera
     const az = (V.az + turn.yaw + (phone ? 90 * smooth(5.2, 6.2, tl.time()) * (1 - smooth(7.7, 8.7, tl.time())) : 0)) * RAD, el = clamp(V.el + turn.pitch * (1 - top), -1, 84) * RAD, far = V.d * (phone ? mix(tl.time() < 1 ? 1.36 - .16 * smooth(.5, 1, tl.time()) : 1.2, .98, top) : Math.max(1, 1.45 / camera.aspect));
     target.set(V.x, V.y, V.z); camera.position.set(target.x + Math.sin(az) * Math.cos(el) * far, Math.max(target.y + Math.sin(el) * far, V.dock > .5 ? -5.5 : 3), target.z + Math.cos(az) * Math.cos(el) * far);
-    camera.lookAt(target); phone ? camera.setViewOffset(W, H, 0, -H * .17, W, H) : camera.setViewOffset(W, H, -W * .14 * V.shift, -H * .1 * V.shift, W, H);
+    camera.lookAt(target); phone ? camera.setViewOffset(W, H, 0, -H * (H < 640 ? .22 : .17), W, H) : camera.setViewOffset(W, H, -W * (H < 480 ? .23 : .14) * V.shift, -H * .1 * V.shift, W, H);
     sky.position.copy(camera.position); scene.fog.near = mix(260, 520, top); scene.fog.far = mix(1300, 1900, top);
     renderer.render(scene, camera);
     const taken = [];

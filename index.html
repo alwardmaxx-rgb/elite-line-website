@@ -43,7 +43,11 @@ header .btn{min-height:44px;padding:0 16px;font-size:15px}#mb,#theme{background:
 .pin::before{content:"";position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;background:var(--org);border:3px solid #fff}
 .pin b,.pin span{display:block;white-space:nowrap;font-size:15px;line-height:1.3}.pin b{margin:-14px 0 0 16px;padding:4px 10px 0;background:var(--navy);color:#fff;border-radius:4px 4px 0 0;font-weight:700}.pin b:last-child{padding-bottom:4px;border-radius:4px}.pin span{margin-left:16px;padding:0 10px 5px;background:var(--navy);color:#d3e2ee;border-radius:0 0 4px 4px}.pin.flip>*{translate:calc(-100% - 32px)}
 @media(max-width:760px),(max-aspect-ratio:9/10){.copy:not(.hero){top:16px;bottom:auto;padding:18px;width:calc(100vw - 36px)}.copy:not(.hero) p{margin-top:8px}.pin b,.pin span{font-size:14px}}
+@media(max-width:600px){.copy.hero{max-width:calc(100vw - 36px)}.copy .act{gap:10px}.copy .btn{padding:0 14px;font-size:15px}}
+@media(max-height:560px){header nav{max-height:calc(100svh - 72px);overflow-y:auto}.copy:not(.hero){padding:18px;bottom:16px}.copy.hero{max-width:min(470px,54vw)}#hint{bottom:12px}.copy.hero .alt{background:var(--bg)}}
+@media(pointer:coarse){#quote .say{line-height:2.4}#quote .say input,#quote .say select{height:44px}}
 @media(max-height:760px){.copy.hero{top:18px}.copy.hero h1{font-size:34px}}
+@media(max-width:380px),(max-height:560px){.copy.hero h1{font-size:28px}.copy.hero p{margin-top:8px;font-size:16px}.copy .act{margin-top:14px}}
 </style>
 <header><a class="logo" href="#home"><svg viewBox="73 185 2025 350" role="img" aria-label="Elite Line, Shipping and Vessel Management"><use href="#lm" x="73" y="185" width="652" height="350"/><use href="#lw" x="766" y="239" width="1323" height="175"/><use href="#lg" x="766" y="436" width="1330" height="82"/></svg></a>
 <nav id="nav" aria-label="Main"><a href="#shipping">Shipping</a><a href="#management">Management</a><a href="#operations">Operations</a><a href="#maintenance">Maintenance</a><a href="#vessels">Vessels for sale</a><a href="#contact">Contact</a></nav>
